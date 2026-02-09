@@ -35,7 +35,7 @@ If you would like to try the generated source code in a live Pharo environment, 
 ```smalltalk
 Metacello new
   baseline: 'SampleMoney';
-  repository: 'github://mumez/smalltalk-dev-plugin-money-example/src';
+  repository: 'github://mumez/smalltalk-dev-plugin-money-example:main/src';
   load.
 ```
 
