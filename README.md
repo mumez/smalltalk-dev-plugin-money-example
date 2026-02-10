@@ -15,7 +15,7 @@ Please help me from the project initialization.
 
 You can watch the actual development process in the video below.
 
-[![Video](https://img.youtube.com/vi/FsIX0DVkOvg/maxresdefault.jpg)](https://youtu.be/FsIX0DVkOvg)
+[![Video](https://img.youtube.com/vi/FsIX0DVkOvg/0.jpg)](https://youtu.be/FsIX0DVkOvg)
 
 
 ## Generated source
