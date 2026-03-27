@@ -6,7 +6,7 @@ The source code in this repository was actually generated from the prompt below.
 ## Prompt
 
 ```
-/st:buddy I'm a Smalltalk beginner. I want to create a Money class
+/st-buddy I'm a Smalltalk beginner. I want to create a Money class
 that can perform arithmetic operations across different currency units.
 Please help me from the project initialization.
 ```
